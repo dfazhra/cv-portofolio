@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id" data-tema="terang">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Website CV dan portofolio interaktif">
+  <title>CV &amp; Portofolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="halaman">
+
+    <div class="toolbar">
+      <button type="button" id="tombol-tema" class="tombol">Mode Gelap</button>
+      <button type="button" id="tombol-cetak" class="tombol tombol-utama">Cetak CV</button>
+    </div>
+
+    <!-- Semua isi di bawah ini diisi oleh script.js dari data.json -->
+    <header class="kepala">
+      <h1 id="nama">Memuat data…</h1>
+      <p id="tagline" class="tagline"></p>
+      <p class="kontak">
+        <span id="nim"></span>
+        <a id="email"></a>
+      </p>
+    </header>
+
+    <p id="pesan-error" class="pesan-error" role="alert" hidden></p>
+
+    <main class="isi">
+      <aside class="samping">
+        <section>
+          <h2>Tentang</h2>
+          <p id="tentang"></p>
+        </section>
+
+        <section>
+          <h2>Keahlian</h2>
+          <ul id="daftar-keahlian" class="daftar-keahlian"></ul>
+        </section>
+      </aside>
+
+      <section class="utama">
+        <h2>Riwayat &amp; Proyek</h2>
+
+        <div class="kontrol">
+          <div id="filter" class="filter" role="group" aria-label="Filter kategori riwayat">
+            <button type="button" class="tombol" data-kategori="Semua" aria-pressed="true">Semua</button>
+            <button type="button" class="tombol" data-kategori="Pendidikan" aria-pressed="false">Pendidikan</button>
+            <button type="button" class="tombol" data-kategori="Pengalaman" aria-pressed="false">Pengalaman</button>
+            <button type="button" class="tombol" data-kategori="Proyek" aria-pressed="false">Proyek</button>
+          </div>
+          <input type="search" id="pencarian" placeholder="Cari riwayat" aria-label="Cari riwayat">
+        </div>
+
+        <div id="daftar-riwayat" aria-live="polite"></div>
+      </section>
+    </main>
+
+  </div>
+</body>
+</html>

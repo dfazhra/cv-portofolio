@@ -1,0 +1,338 @@
+/* ===== Warna tema ===== */
+:root {
+  --latar: #f3f5f7;
+  --kertas: #ffffff;
+  --teks: #1b2430;
+  --teks-redup: #566273;
+  --garis: #d8dee6;
+  --aksen: #1f4e79;
+  --teks-aksen: #ffffff;
+  --hijau: #1b7a43;
+  --biru: #1d63b8;
+  --oranye: #a85a00;
+}
+
+[data-tema="gelap"] {
+  --latar: #10151c;
+  --kertas: #19212b;
+  --teks: #e8edf3;
+  --teks-redup: #a3b0bf;
+  --garis: #334050;
+  --aksen: #8fc1f0;
+  --teks-aksen: #10151c;
+  --hijau: #5fcf8d;
+  --biru: #74b0f7;
+  --oranye: #f2ad55;
+}
+
+/* ===== Dasar ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  background: var(--latar);
+  color: var(--teks);
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.halaman {
+  max-width: 1000px;
+  margin: 32px auto;
+  padding: 32px 48px 48px;
+  background: var(--kertas);
+  border: 1px solid var(--garis);
+  border-radius: 8px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  line-height: 1.15;
+}
+
+h2 {
+  margin-bottom: 16px;
+  font-size: 1.25rem;
+  color: var(--aksen);
+}
+
+h3 {
+  font-size: 1.05rem;
+  line-height: 1.4;
+}
+
+a {
+  color: var(--aksen);
+}
+
+/* ===== Tombol ===== */
+.toolbar {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.tombol {
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 1px solid var(--garis);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--teks);
+  font: inherit;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.tombol:hover {
+  border-color: var(--aksen);
+}
+
+.tombol-utama,
+.tombol[aria-pressed="true"] {
+  border-color: var(--aksen);
+  background: var(--aksen);
+  color: var(--teks-aksen);
+}
+
+.tombol:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 3px solid var(--biru);
+  outline-offset: 2px;
+}
+
+/* ===== Kepala CV ===== */
+.kepala {
+  padding-bottom: 24px;
+  border-bottom: 2px solid var(--aksen);
+}
+
+.tagline {
+  margin-top: 8px;
+  font-size: 1.15rem;
+}
+
+.kontak {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 24px;
+  margin-top: 8px;
+  color: var(--teks-redup);
+}
+
+.pesan-error {
+  margin-top: 24px;
+  color: var(--oranye);
+}
+
+/* ===== Tata letak dua kolom ===== */
+.isi {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 48px;
+  margin-top: 32px;
+}
+
+.samping section + section {
+  margin-top: 32px;
+}
+
+/* ===== Keahlian ===== */
+.daftar-keahlian {
+  padding: 0;
+  list-style: none;
+}
+
+.keahlian {
+  margin-bottom: 16px;
+}
+
+.keahlian.mahir { --warna-level: var(--hijau); }
+.keahlian.menengah { --warna-level: var(--biru); }
+.keahlian.dasar { --warna-level: var(--oranye); }
+
+.keahlian-info {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.badge {
+  flex-shrink: 0;
+  color: var(--warna-level);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.progress {
+  height: 8px;
+  margin-top: 4px;
+  overflow: hidden;
+  border-radius: 4px;
+  background: var(--garis);
+}
+
+.progress-bar {
+  height: 100%;
+  background: var(--warna-level);
+}
+
+/* ===== Filter dan pencarian ===== */
+.kontrol {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+#pencarian {
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid var(--garis);
+  border-radius: 6px;
+  background: var(--kertas);
+  color: var(--teks);
+  font: inherit;
+}
+
+#pencarian::placeholder {
+  color: var(--teks-redup);
+  opacity: 1;
+}
+
+/* ===== Riwayat ===== */
+.riwayat {
+  display: grid;
+  grid-template-columns: 136px minmax(0, 1fr);
+  gap: 24px;
+  padding: 20px 0;
+}
+
+.riwayat + .riwayat {
+  border-top: 1px solid var(--garis);
+}
+
+.periode,
+.durasi {
+  display: block;
+}
+
+.periode {
+  font-weight: 600;
+}
+
+.durasi,
+.instansi,
+.kosong {
+  color: var(--teks-redup);
+  font-size: 0.95rem;
+}
+
+.instansi {
+  margin-bottom: 8px;
+}
+
+.kosong {
+  padding: 24px 0;
+}
+
+/* ===== Tablet ===== */
+@media (max-width: 800px) {
+  .halaman {
+    margin: 0;
+    padding: 24px;
+    border: 0;
+    border-radius: 0;
+  }
+
+  .isi {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+}
+
+/* ===== HP ===== */
+@media (max-width: 500px) {
+  .halaman {
+    padding: 16px;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  .riwayat {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  .riwayat-waktu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 12px;
+  }
+}
+
+/* ===== Cetak: selalu terang, tanpa tombol ===== */
+@media print {
+  @page {
+    size: A4;
+    margin: 15mm;
+  }
+
+  :root,
+  [data-tema="gelap"] {
+    --latar: #ffffff;
+    --kertas: #ffffff;
+    --teks: #000000;
+    --teks-redup: #444444;
+    --garis: #cccccc;
+    --aksen: #1f4e79;
+    --hijau: #1b7a43;
+    --biru: #1d63b8;
+    --oranye: #a85a00;
+  }
+
+  .toolbar,
+  .kontrol {
+    display: none;
+  }
+
+  body {
+    font-size: 11pt;
+  }
+
+  .halaman {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  .isi {
+    grid-template-columns: 200px minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .riwayat,
+  .keahlian {
+    break-inside: avoid;
+  }
+
+  .progress,
+  .progress-bar {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}

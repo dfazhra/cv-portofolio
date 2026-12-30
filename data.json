@@ -1,0 +1,58 @@
+{
+  "profil": {
+    "nama": "Difa Az-Zahra Hakim",
+    "nim": "K3524009",
+    "tagline": "Mahasiswa Pendidikan Teknik Informatika dan Komputer yang sedang belajar pengembangan web",
+    "email": "h.difaazzahra@gmail.com",
+    "tentang": "Saya mahasiswa Pendidikan Teknik Informatika dan Komputer di Universitas Sebelas Maret. Saya tertarik pada pengembangan web dan saat ini sedang memperkuat dasar HTML, CSS, dan JavaScript melalui tugas kuliah dan pengalaman magang membuat website penyimpanan arsip."
+  },
+  "riwayat": [
+    {
+      "kategori": "Pendidikan",
+      "judul": "Pendidikan Teknik Informatika dan Komputer",
+      "instansi": "Universitas Sebelas Maret",
+      "tahun_mulai": 2024,
+      "tahun_selesai": null,
+      "deskripsi": "Mempelajari bidang informatika dan kependidikan, termasuk pemrograman web."
+    },
+    {
+      "kategori": "Pendidikan",
+      "judul": "SMA MIPA",
+      "instansi": "SMA Negeri 2 Kroya",
+      "tahun_mulai": 2021,
+      "tahun_selesai": 2024,
+      "deskripsi": "Menempuh pendidikan menengah atas pada peminatan Matematika dan Ilmu Pengetahuan Alam."
+    },
+    {
+      "kategori": "Pengalaman",
+      "judul": "Magang Bagian IT",
+      "instansi": "Sekretariat DPRD Kota Surakarta",
+      "tahun_mulai": 2025,
+      "tahun_selesai": 2025,
+      "deskripsi": "Membuat website penyimpanan arsip untuk mengelola arsip Sekretariat DPRD, dari yang terlama hingga terbaru."
+    },
+    {
+      "kategori": "Proyek",
+      "judul": "Website Penyimpanan Arsip",
+      "instansi": "Sekretariat DPRD Kota Surakarta",
+      "tahun_mulai": 2025,
+      "tahun_selesai": 2025,
+      "deskripsi": "Website untuk menyimpan arsip lama dan baru di satu tempat, dibuat selama magang."
+    },
+    {
+      "kategori": "Proyek",
+      "judul": "Website CV & Portofolio Interaktif",
+      "instansi": "Tugas Pemrograman Web",
+      "tahun_mulai": 2026,
+      "tahun_selesai": 2026,
+      "deskripsi": "Website CV dengan data dari file JSON, filter riwayat, mode gelap, dan tampilan khusus cetak."
+    }
+  ],
+  "keahlian": [
+    { "nama": "HTML", "skor": 75 },
+    { "nama": "CSS", "skor": 70 },
+    { "nama": "JavaScript", "skor": 55 },
+    { "nama": "Git & GitHub", "skor": 50 },
+    { "nama": "Microsoft Office", "skor": 75 }
+  ]
+}
