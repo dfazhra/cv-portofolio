@@ -2,9 +2,9 @@
 
 Tugas remedial Pemrograman Web, dibuat dengan HTML, CSS, dan JavaScript tanpa framework.
 
-- Nama: [Nama Lengkap]
-- NIM: [NIM]
-- Website: [Link GitHub Pages]
+- Nama: Difa Az-Zahra Hakim
+- NIM: K3524009
+- Website: https://dfazhra.github.io/cv-portofolio/
 
 ## Fitur
 
